@@ -1,0 +1,44 @@
+{
+  "courses": [
+    {
+      "name": "ReactJS Cơ Bản ",
+      "credit": 3,
+      "id": 1
+    },
+    {
+      "name": "TypeScript",
+      "credit": 2,
+      "id": 2
+    },
+    {
+      "id": 3,
+      "name": "Cấu trúc dữ liệu",
+      "credit": 3,
+      "category": "Cơ sở",
+      "teacher": "Lê Văn C"
+    },
+    {
+      "id": 4,
+      "name": "Lập trình C",
+      "credit": 4,
+      "category": "Đại cương",
+      "teacher": "Phạm Văn D"
+    },
+    {
+      "title": "hoadv",
+      "name": "hoadv",
+      "id": 5
+    },
+    {
+      "name": "hoadv1",
+      "id": 6
+    }
+  ],
+  "users": [
+    {
+      "email": "234@gmail.com",
+      "password": "$2a$10$GZXOBuNUO6GAZprSDUP5O.E/sLY1csHGxXeh7S6kSD9kiNih8VVkK",
+      "id": 1
+    }
+  ]
+}
